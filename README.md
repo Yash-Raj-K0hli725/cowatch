@@ -110,14 +110,3 @@ Lobby ──(validate name + video)──▶ ProcessEngine screen
 - [ ] In-room chat and presence
 
 ---
-
-## Resume Bullet Points
-
-> Short, factual descriptions of this project for a resume or portfolio.
-
-- Built **CoWatch**, a native Android watch-party app in **Kotlin + Jetpack Compose**, following **MVVM** with **Hilt** dependency injection, **Coroutines/Flow**, and type-safe **Navigation Compose**.
-- Built a **memory-efficient streaming video upload** with Ktor `ChannelWriterContent`. Files are piped directly from the `ContentResolver` to **presigned storage URLs**, and **real-time byte-level progress** is shown through `StateFlow`.
-- Designed a **generic, type-safe networking layer** (`Konnect<T>`) over Ktor that returns sealed result types and turns HTTP and connectivity failures into messages users can read.
-- Built a **3-step upload pipeline** (create room → direct-to-storage upload → completion callback), so the backend can transcode to **HLS** for playback with **Media3 ExoPlayer**.
-- Built a **reusable animated notification system** and custom Compose components (custom `Modifier`s, theming, typography) for a consistent dark UI.
-- Set up **per-environment builds** with `BuildConfig` fields read from `local.properties`, **R8** minification and resource shrinking, and Gradle **Version Catalogs**.
